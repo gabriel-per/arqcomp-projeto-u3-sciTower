@@ -35,6 +35,7 @@ elif (opt == 2):
 else:
     raise ValueError("[ERR]: Selecione uma opcao valida!")
 
+
 while(1):
 
     address = int(input(">> Insira um endereco: "))
@@ -42,7 +43,7 @@ while(1):
     if (address > 31 or address < -1):
         raise ValueError("[ERR]: Endereco deve estar entre 0 e 31.")
     
-    elif (address == -1):
+    elif (address == -1): # printa estatísticas e estado atual da memória e cache
         print("\n=== MEMORIA PRINCIPAL FINAL ===\n")
         print("Endereco | Valor")
         for i, word in enumerate(main_memory):
@@ -71,7 +72,7 @@ while(1):
                     print("Conteudo: vazio")
 
         except:
-            raise ValueError("[ERR]: Cache vazio!")
+            raise ValueError("[ERR]: Erro ao ler o cache!")
 
         n_total = n_hits + n_miss
         print("\n=== ESTATISTICAS FINAIS ===\n")
@@ -88,6 +89,7 @@ while(1):
             print(f"Taxa de miss: {floor((n_miss / n_total) * 100)}%")
 
         break
+
 
     main_mem_block = address // words_per_block # block in main memory
     line_index = main_mem_block % 4 # index of the cache line
