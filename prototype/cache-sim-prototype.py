@@ -1,8 +1,8 @@
 # Protótipo em Python para o Projeto Final da U3
 from math import floor
 
+# cada linha do cache contém um bit de validade (0/1), tag e o bloco
 # config 1
-# cada linha contém um bit de validade (0/1), 
 config_a = [{"bit_de_validade": 0, "tag": 0, "bloco": ["", ""]}, {"bit_de_validade": 0, "tag": 0, "bloco": ["", ""]}, {"bit_de_validade": 0, "tag": 0, "bloco": ["", ""]}, {"bit_de_validade": 0, "tag": 0, "bloco": ["", ""]}]
 # config 2
 config_b = [{"bit_de_validade": 0, "tag": 0, "bloco": ["", "", "", ""]}, {"bit_de_validade": 0, "tag": 0, "bloco": ["", "", "", ""]}, {"bit_de_validade": 0, "tag": 0, "bloco": ["", "", "", ""]}, {"bit_de_validade": 0, "tag": 0, "bloco": ["", "", "", ""]}]
