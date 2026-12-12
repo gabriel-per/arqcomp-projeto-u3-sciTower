@@ -1,0 +1,1 @@
+# Simulador de Cache/Memória com Hit e Miss 💽
